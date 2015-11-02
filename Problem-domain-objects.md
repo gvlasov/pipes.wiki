@@ -1,6 +1,6 @@
 This page presents a definition of "problem domain objects" that is used *only in the context of this library*.
 
-Problem domain objects are objects that represent things in the problem domain. For example, in geometry computations, class `Rectangle` would represent a rectangle, `Circle` would represent a circle and so on.
+Problem domain objects are objects that represent things in the problem domain. For example, in the domain of geometry computations, class `Rectangle` would represent a rectangle, `Circle` would represent a circle and so on.
 
 Not all Java objects are problem domain objects. 
 
