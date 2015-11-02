@@ -4,5 +4,5 @@ Problem domain objects are objects that represent things in the problem domain. 
 
 Not all Java objects are problem domain objects. 
 
-- `org.tendiwa.pipes.Fluid`, `java.util.Stream` or `java.util.function.Function` don't represent anything, they are a way to organize your code using predefined inioms.
+- `org.tendiwa.pipes.Fluid`, `java.util.Stream` or `java.util.function.Function` don't represent anything, they are a way to organize your code using predefined idioms.
 - Java Collections are not problem domain objects either, they are collections of either 1) other collections or 2) problem domain objects.
