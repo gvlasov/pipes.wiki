@@ -12,16 +12,6 @@ public final class Rectangle {
     public Rectangle(int x, int y, int width, int height) {
         this.validateDimension("width", width);
         this.validateDimension("height", width);
-        if (width < 1) {
-            throw new IllegalArgumentException(
-                "Wrong width "+width+"; must be >= 1"
-            );
-        }
-        if (height < 1) {
-            throw new IllegalArgumentException(
-                "Wrong height "+height+"; must be >= 1"
-            );
-        }
         this.x = x;
         this.y = y;
         this.width = width;
