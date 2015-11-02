@@ -10,6 +10,8 @@ public final class Rectangle {
     public final int height;
 
     public Rectangle(int x, int y, int width, int height) {
+        this.validateDimension("width", width);
+        this.validateDimension("height", width);
         if (width < 1) {
             throw new IllegalArgumentException(
                 "Wrong width "+width+"; must be >= 1"
@@ -24,6 +26,24 @@ public final class Rectangle {
         this.y = y;
         this.width = width;
         this.height = height;
+    }
+
+    private static void validateDimension(String name, int dimension) {
+        if (dimension < 1) {
+            throw new IllegalArgumentException(
+                "Wrong " + name + " " + dimension + "; must be >= 1"
+            );
+        }
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        // ...
+    }
+
+    @Override
+    public int hashCode() {
+        // ...
     }
 }
 ```
