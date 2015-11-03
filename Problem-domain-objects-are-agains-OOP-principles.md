@@ -1,7 +1,0 @@
-It is completely fair to tell that the problem domain classes described earlier go against the OOP principle of combining data and operations on that data in classes. Seriously, why `RectangleProperties.maxX(r)` instead of `r.maxX()`?
-
-PDC approach intentionally separates data and operations on that data in a manner closer to functional programming. There are two reasons behind this.
-
-First, there is a possibly infinite number of operations we can define for a PDC, and if we put them all in the PDC, it will approach infinite size, which is against the general good practice of keeping program modules as small as possible. However, if we keep operations separate from the PDC definition, we can create a possibly infinite amount of small modules which define operations on the PDC, which is much better.
-
-Second, apart from the creator of the library, there are users of the library who want to extend it. Users can't add operations to existing classes, so in order to define an operation on your `Rectangle` class, they'd have to create their own modules. It creates inconsistency if some of the operations on `Rectangle` are in the `Rectangle` class itself, and others are in user modules: why `new Rectangle(1,2,3,4).maxX()`, but `k Thus, separating the operations on `Rectangle` from the rectangle class, we blur the distinction between "designer defined operations" and "user defined operations".
